@@ -1,0 +1,145 @@
+<browser-action actionType="BrowserCaptureRequests" isHit="false"
+    name="Capture requests" uid="6188ea1d-ae2a-408f-a2bf-8f6c7fea982c">
+    <description>Configure the capture of HTTP requests metrics for analysis purpose. 
+It allows to capture the metrics (duration, TTFB, success...) of the requests sent and responses received between the browser and the server.
+By default when no regexp/url/resourceType parameter is specified, then all the HTTP request metrics are aggregated in a single group.
+When a matching criteria is defined (regexp/url/resourceType), the metrics of all HTTP requests matching it are aggregated in a group, and the non-matching one in a different group (for example with regexp (.*)\.html then requests will be split in two different groups: one for all HTML pages and another one for all other resources). When multiple matching criteria are defined (regexp/url/resourceType), they are applied in order they are defined.
+
+Possible parameters are:&#xd;
+- regexp (optional): The regular expression to group the requests (the matching check is applied on the full request URL: scheme, host name, port number, path and URL parameters).  Default value is ".*".&#xd;
+- url (optional): The URL to group the requests (excluding query parameters). &#xd;
+- resourceType (optional): The resource type to group the requests (possible values are document, stylesheet, image, media, font, script, texttrack, xhr, fetch, eventsource, websocket, manifest, ping, other). &#xd;
+- includeCache (optional): By default, only the requests sent over the network are captured (including the requests with 304 'Not Modified' response status since it includes network exchange). Set the value to true to capture also the requests locally loaded from the browser memory or disk cache (no network interaction). Default value is "false".&#xd;
+</description>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/551239cd8dd24f2e249b.wasm"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/947.4dafc6b10fab380915d8.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/7492e5a6889e79462db8.wasm"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/libs/dotnet/Regex101.n9f0srzaea.dll"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/514.218c8f61fea291bd9b50.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3oQIwl9FgsAXHNlYzg.2cf293207858c433f818.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F63fjptAgt5VM-kVkqdyU8n1isq131nj-otFQ.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/afd37f04fc4cf0454765.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6pfjptAgt5VM-kVkqdyU8n1ioa0XdgregdFOFh.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/afe108fc26b02ad6df35.wasm"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3twJwl9FgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3oQIwlRFgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/941.46db0f72e17f97f56c41.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/580b1af10b8c95ed5968.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlBFgsAXHNk.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/fonts.9147a8ad218e75b0f18e.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlRFgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/902.d9ef1afe76b396fc679a.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3oQIwl5FgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/524.d82327a6329da35569a2.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3oQIwlBFgsAXHNk.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/default--.3d1e0ef6711447595efc.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/651.b2ce7072d0333ab0b69d.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3oQIwl1FgsAXHNlYzg.aea782aa8bf52267fa11.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/libs/dotnet/System.Collections.afyxtbon3w.dll"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3twJwl5FgsAXHNlYzg.29020a16c600cc89938b.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/884.a0ae338d6d48711b759d.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlRFgsAXHNlYzg.db5cf17ca759a8288564.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl5FgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/168.ccd7aedb09d94dbe33a0.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/871.11bbb9780f69d3240667.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUQjIg1_i6t8kCHKm459WxRxi7m0dR9pBOi.de8f4f9182db026bf272.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3oQIwlBFgsAXHNk.5e4f0abe1e1ef797af8a.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/9d29ca7e5a452a38aec2.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUQjIg1_i6t8kCHKm459WxRxi7m0dR9pBOi.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F63fjptAgt5VM-kVkqdyU8n1iEq131nj-otFQ.8f32688bfafa0add196a.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/40393398a3ef9355db83.wasm"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6pfjptAgt5VM-kVkqdyU8n1ioa2HdgregdFOFh.9c9176227818beea0294.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/419.d5de34aecbc25dacb748.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/67.a2f4debb3205b5027630.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUSjIg1_i6t8kCHKm459WZhyyTh89ZNpQ.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/13.b28712415603f858039d.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6pfjptAgt5VM-kVkqdyU8n1ioa1XdgregdFA.bee5beb67a03cad1634b.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3twJwl1FgsAXHNlYzg.df8d3f7d80039bd07dae.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3oQIwl5FgsAXHNlYzg.d742e7ae6606125166d1.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl9FgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/291.d67534f266ea2fcef322.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F63fjptAgt5VM-kVkqdyU8n1isq131nj-otFQ.fb3e9ad3340bdfa1fa69.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUQjIg1_i6t8kCHKm459WxRxC7m0dR9pBOi.9862ddb706d1b8a01ab6.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/556.de04072945b2f7c7bdf4.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/cb2a19bbc5580dfdacb6.wasm"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F63fjptAgt5VM-kVkqdyU8n1iIq131nj-otFQ.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/650.739cbb61fd75f08c20ef.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/732935176d4d50921654.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3oQIwl1FgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl1FgsAXHNlYzg.69fab6579f6d9af8a9e2.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/34.d58a50d9e92b73895a2a.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlBFgsAXHNk.34c0c730aeaf89bacc01.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6pfjptAgt5VM-kVkqdyU8n1ioa23dgregdFOFh.5467d8cffcf2cd39e4e8.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6pfjptAgt5VM-kVkqdyU8n1ioa2ndgregdFOFh.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6pfjptAgt5VM-kVkqdyU8n1ioa0XdgregdFOFh.5ed70d0c7b5900113d0a.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3twJwl9FgsAXHNlYzg.30112ebd5b5f9d0bcb1b.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUSjIg1_i6t8kCHKm459WdhyyTh89ZNpQ.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUQjIg1_i6t8kCHKm459WxRxy7m0dR9pBOi.4ed4d542452954916a78.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/848.62722cca2ecc13e7af07.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3oQIwlRFgsAXHNlYzg.2b58ed7233b5898d0e5b.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/e23d328b636dfface6c0.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6pfjptAgt5VM-kVkqdyU8n1ioa23dgregdFOFh.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/143.6d79ecc2be31cc6b77b8.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUSjIg1_i6t8kCHKm459WZhyyTh89ZNpQ.1bd75efa9e7493020723.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/manifest.webmanifest"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F63fjptAgt5VM-kVkqdyU8n1iIq131nj-otFQ.290c82ef5fe215b4089c.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F63fjptAgt5VM-kVkqdyU8n1iAq131nj-otFQ.c56b45597299ce47df7f.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/23.ea1ced7c1683779eafd2.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.06fca3e534134e9c7968.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/706.89171a461b94553d8024.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F63fjptAgt5VM-kVkqdyU8n1iEq131nj-otFQ.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3twJwl1FgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/789.9e3d5b18c23db4ebb827.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/485.4c578e196d3fcff50fda.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUSjIg1_i6t8kCHKm459W1hyyTh89ZNpQ.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/217.751ac8a496bc0ed1f552.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/321.a0d932bfd50d5c7dd9ee.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUSjIg1_i6t8kCHKm459WRhyyTh89ZNpQ.dee7faaab9e0afc88e1f.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/714.34da2293ea013acda010.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/offline"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/823.cabcad5703431e61790b.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUSjIg1_i6t8kCHKm459WRhyyTh89ZNpQ.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/859.687baebf9f6ec23e0f6d.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/codeGeneratorModal.6cef0c9e35be36f44753.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/bundle.24c7d55e83b4a7038e83.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUQjIg1_i6t8kCHKm459WxRyS7m0dR9pA.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl5FgsAXHNlYzg.d987923d1d6e35c3e1b3.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/accountPage.bbe687643b7af691091d.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUQjIg1_i6t8kCHKm459WxRzS7m0dR9pBOi.fe3251e7b54229695dff.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgsAXHNk.022cb9ca6f8c1bb1d5c3.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUSjIg1_i6t8kCHKm459WdhyyTh89ZNpQ.3459b3d953838dfc3758.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/503.4fc4e44faad26670f735.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/684.ef4b896b90f77f97e0d1.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUSjIg1_i6t8kCHKm459W1hyyTh89ZNpQ.29e912322c4c51146d60.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/c81e37efb8ae1d9dafa2.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.73f48d747e3908e4ba64.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3twJwlRFgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3twJwl5FgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/libs/dotnet/System.Private.CoreLib.2h0bozcagq.dll"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6pfjptAgt5VM-kVkqdyU8n1ioa1XdgregdFA.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUQjIg1_i6t8kCHKm459WxRxC7m0dR9pBOi.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://srv.carbonads.net/ads/CWBDE27U.json"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6pfjptAgt5VM-kVkqdyU8n1ioa2HdgregdFOFh.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3oQIwl9FgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6pfjptAgt5VM-kVkqdyU8n1ioa2ndgregdFOFh.d6fdfed740c7b1823a89.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/4916b0a3efb0e7fb4577.wasm"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/JTUQjIg1_i6t8kCHKm459WxRyS7m0dR9pA.cff37ce942dbec00219a.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl9FgsAXHNlYzg.cdeb9ffa7266953e0b41.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/436.4dfad4c1b41926b1732a.chunk.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F63fjptAgt5VM-kVkqdyU8n1iAq131nj-otFQ.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/-F6qfjptAgt5VM-kVkqdyU8n3twJwlRFgsAXHNlYzg.75bf76c69bccf6728018.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgsAXHNk.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/699.9a05889fa5553759577f.css"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUQjIg1_i6t8kCHKm459WxRzS7m0dR9pBOi.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/6c93d86544c8641b03e7.js"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/montserrat/JTUQjIg1_i6t8kCHKm459WxRxy7m0dR9pBOi.woff2"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://regex101.com/static/assets/fonts/ibm-plex-mono/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl1FgsAXHNlYzg.woff2"/>
+    <custom-action-parameter name="resourceType" type="TEXT" value="script"/>
+    <custom-action-parameter name="resourceType" type="TEXT" value="other"/>
+    <custom-action-parameter name="resourceType" type="TEXT" value="stylesheet"/>
+    <custom-action-parameter name="resourceType" type="TEXT" value="font"/>
+    <custom-action-parameter name="resourceType" type="TEXT" value="image"/>
+    <custom-action-parameter name="resourceType" type="TEXT" value="document"/>
+</browser-action>
