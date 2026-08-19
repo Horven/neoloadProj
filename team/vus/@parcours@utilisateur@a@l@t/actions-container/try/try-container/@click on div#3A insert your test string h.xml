@@ -25,5 +25,5 @@ Possible parameters are:&#xd;
 </description>
     <custom-action-parameter name="selector" type="TEXT" value="internal:role=textbox[name=&quot;insert your test string here&quot;i]"/>
     <custom-action-parameter name="selector" type="TEXT" value="div > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1)"/>
-    <screenshotFileDescription>team/vus/@parcours@utilisateur/%resources%/recorded-screenshots/sc_ace01445-e102-4e55-a7d2-6d1a91989886.jpg</screenshotFileDescription>
+    <screenshotFileDescription>team/vus/@parcours@utilisateur@a@l@t/%resources%/recorded-screenshots/sc_ace01445-e102-4e55-a7d2-6d1a91989886.jpg</screenshotFileDescription>
 </browser-action>

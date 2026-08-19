@@ -25,5 +25,5 @@ Possible parameters are:&#xd;
 </description>
     <custom-action-parameter name="selector" type="TEXT" value="div >> internal:has-text=/^insert your regular expression here$/ >> nth=4"/>
     <custom-action-parameter name="selector" type="TEXT" value="div > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)"/>
-    <screenshotFileDescription>team/vus/@parcours@utilisateur/%resources%/recorded-screenshots/sc_27df0006-895e-4667-8860-467a9cd3aba8.jpg</screenshotFileDescription>
+    <screenshotFileDescription>team/vus/@parcours@utilisateur@a@l@t/%resources%/recorded-screenshots/sc_27df0006-895e-4667-8860-467a9cd3aba8.jpg</screenshotFileDescription>
 </browser-action>

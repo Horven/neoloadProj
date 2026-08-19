@@ -1,6 +1,6 @@
 <virtual-user errorPolicy="DO_NOTHING"
     failedAssertionPolicy="DO_NOTHING" slaProfileEnabled="false"
-    type="LEGACY" uid="ParcoursUtilisateur">
+    type="LEGACY" uid="ParcoursUtilisateurALT">
     <init-container element-number="1" execution-type="0" pacingEnd="0"
         pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
         slaProfileEnabled="false" weightsEnabled="false">
@@ -11,7 +11,7 @@
         pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
         slaProfileEnabled="false" weightsEnabled="false">
         <description>Eléments répétés jusqu'à que l'Utilisateur Virtuel s'arrête.</description>
-        <weighted-embedded-action uid="6cac6abe-011f-4780-8fca-20927684620c"/>
+        <weighted-embedded-action uid="815fbee4-913e-41e5-a14d-f81592d77576"/>
         <weighted-embedded-action uid="98fea44e-9d4b-4f92-919c-daa27f62a7b4"/>
     </actions-container>
     <end-container element-number="1" execution-type="0" pacingEnd="0"

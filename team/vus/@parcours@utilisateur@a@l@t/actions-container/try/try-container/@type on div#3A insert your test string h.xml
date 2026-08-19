@@ -1,5 +1,5 @@
 <browser-action actionType="BrowserType" isHit="false"
-    name="Type on div: insert your regular expre" uid="d5aca700-bf86-43cc-bb9c-aa902b02640b">
+    name="Type on div: insert your test string h" uid="f2cf5fbd-611c-41dd-8755-c597ec857c17">
     <description>Type some text inside an element.
 
 Possible parameters are:&#xd;
@@ -21,8 +21,8 @@ Possible parameters are:&#xd;
 - waitForDownload.timeout (optional): If applicable, the download must start within the specified timeout in ms. By default the OpenBrowser defaultNavigationTimeout is used. Maximum value is 200000. If the timeout is set to 0, the download will be waited indefinitely.&#xd;
 - ignoreErrors (optional): Set this option to true to ignore errors for this action. This is useful for handling conditional actions without having to resort to a "If...Then...Else" or a "Try...Catch" block. Default value is "false".&#xd;
 </description>
-    <custom-action-parameter name="selector" type="TEXT" value="internal:role=textbox[name=&quot;insert your regular&quot;i]"/>
-    <custom-action-parameter name="selector" type="TEXT" value="div > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1)"/>
+    <custom-action-parameter name="selector" type="TEXT" value="internal:role=textbox[name=&quot;insert your test string here&quot;i]"/>
+    <custom-action-parameter name="selector" type="TEXT" value="div > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1)"/>
     <custom-action-parameter name="text" type="TEXT" value="aze"/>
-    <screenshotFileDescription>team/vus/@parcours@utilisateur/%resources%/recorded-screenshots/sc_d5aca700-bf86-43cc-bb9c-aa902b02640b.jpg</screenshotFileDescription>
+    <screenshotFileDescription>team/vus/@parcours@utilisateur@a@l@t/%resources%/recorded-screenshots/sc_f2cf5fbd-611c-41dd-8755-c597ec857c17.jpg</screenshotFileDescription>
 </browser-action>
